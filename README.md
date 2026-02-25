@@ -1,4 +1,4 @@
-# GEP-MLC
+# GC 1 GC k Algorithms
 
  **Evolving Multi-label Classification Rules with Gene Expression Programming: A Preliminary Study**  
 >HAIS 2010
