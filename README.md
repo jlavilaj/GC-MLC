@@ -1,4 +1,4 @@
-# GC 1 GC k Algorithms
+# GC Algorithm
 
  **Evolving Multi-label Classification Rules with Gene Expression Programming: A Preliminary Study**  
 >HAIS 2010
